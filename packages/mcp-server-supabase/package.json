@@ -1,5 +1,5 @@
 {
-  "name": "@supabase/mcp-server-supabase",
+  "name": "@iflow-mcp/supabase-mcp",
   "mcpName": "com.supabase/mcp",
   "version": "0.5.9",
   "description": "MCP server for interacting with Supabase",

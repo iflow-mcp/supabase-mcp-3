@@ -1,8 +1,8 @@
 {
   "scripts": {
-    "build": "pnpm --filter @supabase/mcp-utils --filter @supabase/mcp-server-supabase build",
-    "test": "pnpm --parallel --filter @supabase/mcp-utils --filter @supabase/mcp-server-supabase test",
-    "test:coverage": "pnpm --filter @supabase/mcp-server-supabase test:coverage",
+    "build": "pnpm --filter @supabase/mcp-utils --filter @iflow-mcp/supabase-mcp build",
+    "test": "pnpm --parallel --filter @supabase/mcp-utils --filter @iflow-mcp/supabase-mcp test",
+    "test:coverage": "pnpm --filter @iflow-mcp/supabase-mcp test:coverage",
     "format": "biome check --write .",
     "format:check": "biome check ."
   },
